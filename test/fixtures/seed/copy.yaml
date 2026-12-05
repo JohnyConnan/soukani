@@ -158,6 +158,13 @@ call:
   opensSoon: { cs: Přihlašovací formulář zveřejníme na tomto místě., en: The application form will be published here. }
   apply: { cs: Vyplnit přihlášku, en: Open the application form }
   closed: { cs: Příjem přihlášek byl uzavřen. Všechny přihlášené soubory informujeme e-mailem., en: Applications are closed. All applicants are notified by email. }
+  closedBox:
+    cs:
+      - Příjem přihlášek byl uzavřen. Děkujeme všem souborům, které se přihlásily!
+      - "Umělecká komise festivalu teď vybírá soubory z přihlášek a zaslaných videozáznamů. Výběr zveřejníme koncem roku {yearBefore} a všem přihlášeným souborům dáme vědět e-mailem."
+    en:
+      - Applications are closed. Thank you to all the groups who applied!
+      - "The festival's artistic committee is now selecting the groups from the applications and videos. The selection will be published at the end of {yearBefore}, and all applicants will be notified by email."
   contact: { cs: "Dotazy k přihláškám:", en: "Questions about applications:" }
 groups:
   heading: { cs: Soubory, en: Groups }

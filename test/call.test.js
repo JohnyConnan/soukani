@@ -29,8 +29,12 @@ test("call closed: no button, closed text", async () => {
   const p = await fixture("call-closed");
   const cs = callSection(p.get("/prihlasky/"));
   assert.doesNotMatch(cs, /class="button"/);
-  assert.match(cs, /Příjem přihlášek byl uzavřen\. Všechny přihlášené soubory informujeme e-mailem\./);
-  assert.match(callSection(p.get("/en/applications/")), /Applications are closed\. All applicants are notified by email\./);
+  assert.match(cs, /Příjem přihlášek byl uzavřen\. Děkujeme všem souborům, které se přihlásily!/);
+  assert.match(cs, /Výběr zveřejníme koncem roku 2026 a všem přihlášeným souborům dáme vědět e-mailem\./);
+  const en = callSection(p.get("/en/applications/"));
+  assert.doesNotMatch(en, /class="button"/);
+  assert.match(en, /Applications are closed\. Thank you to all the groups who applied!/);
+  assert.match(en, /The selection will be published at the end of 2026, and all applicants will be notified by email\./);
 });
 
 test("conditions print the edition record's numbers and the deadline", async () => {
