@@ -32,3 +32,20 @@
       organized by Základní umělecká škola Ostrov. Performances take place at the Ostrov
       Cultural and Creative Centre, seminars at the school.
   link: { page: about }
+- id: 2026-call-closed-2027
+  edition: 2027
+  date: 2026-12-05
+  published: true
+  title:
+    cs: Příjem přihlášek je uzavřen – děkujeme!
+    en: Applications are closed – thank you!
+  text:
+    cs: >-
+      Uzávěrka přihlášek na Soukání Ostrov 2027 je za námi. Děkujeme všem souborům, které se
+      přihlásily a poslaly nám videozáznam své inscenace! Umělecká komise festivalu teď vybírá
+      soubory a výběr zveřejníme koncem roku 2026.
+    en: >-
+      The application deadline for Soukání Ostrov 2027 has passed. Thank you to all the groups
+      who applied and sent us a video of their production! The festival's artistic committee is
+      now selecting the groups, and the selection will be published at the end of 2026.
+  link: { page: applications, anchor: call }

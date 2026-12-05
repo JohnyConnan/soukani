@@ -22,7 +22,9 @@
       {%- if edition.call == 'open' %}
       <a class="button" href="{{ edition.applyUrl }}" rel="noopener">{{ cc.apply | t(lang) }}</a>
       {%- elif edition.call == 'closed' %}
-      <p class="call-closed">{{ cc.closed | t(lang) }}</p>
+      {%- for para in cc.closedBox | t(lang) %}
+      <p class="call-closed">{{ para | fill({ yearBefore: edition.year - 1 }) }}</p>
+      {%- endfor %}
       {%- elif edition.applyOpensOn %}
       <p class="call-opens">{{ cc.opensOn | t(lang) | fill({ date: edition.applyOpensOn | date(lang) }) }}</p>
       {%- else %}
