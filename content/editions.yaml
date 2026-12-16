@@ -39,17 +39,7 @@
   groupsComplete: false
   externalArchiveUrl: null
   externalPhotosUrl: null
-  highlight:
-    cs: >-
-      Velkým inspiračním zdrojem ročníku 2027 bude profesionální divadelní soubor z Jižní Koreje,
-      který do Karlovarského kraje přinese pohled do asijského divadla. Jeho členové společně
-      se souborem HOP-HOP připraví v rámci společného projektu inscenaci propojující prvky
-      asijského a evropského divadla.
-    en: >-
-      A major source of inspiration in 2027 will be a professional theatre company from
-      South Korea, bringing a view of Asian theatre to the Karlovy Vary region. Together with
-      the HOP-HOP ensemble, its members will create a joint production that links elements
-      of Asian and European theatre.
+  highlight: null
 
 - year: 2025
   number: 15
